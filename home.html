@@ -1,0 +1,95 @@
+<!-- START LANDING PAGE CONTENT -->
+    <main class="w-full bg-gray-900">
+
+        <section class="hero-section relative h-screen overflow-hidden flex items-center justify-center" data-aos="fade-up">
+            <div class ="absolute inset-0 w-full h-full bg-cover" style="background-image: url('https://www.japan-guide.com/g18/3007_01.jpg');"></div>
+            <div class="absolute inset-0 bg-black opacity-40"></div> <!-- Dark overlay -->
+            <div class="relative z-10 max-w-6xl mx-auto text-center text-white px-4">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight text-white" data-aos="fade-right" data-aos-delay="100">
+                    {{ title }}
+                </h1>
+                <p class="text-white text-lg md:text-xl max-w-2xl mx-auto mb-10" data-aos="fade-left" data-aos-delay="200">
+                    {{ description }}
+                </p>
+                <button class="mt-4 px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-full shadow-lg transition duration-1000 hover:bg-white hover:text-black" data-aos="fade-up" data-aos-delay="300">Early Bird Registration</button>
+                <!-- Remove the hero image from the center -->
+            </div>
+
+        </section>
+
+        <!-- Stats / Trust Section -->
+        <section class="bg-gray-900 py-10 border-b border-gray-700" data-aos="fade-up">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-1 gap-8 text-center">
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <h3 class="text-3xl font-bold text-gray-100">{{ stats[0].value }}</h3>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Game Products Section -->
+        <section class="max-w-7xl mx-auto px-4 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- France -->
+                <div class="bg-white rounded-xl overflow-hidden shadow border flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="France" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">France</h3>
+                        <p class="text-gray-700 text-sm mb-4 flex-1">The largest country in Western Europe, has long been a gateway between the continent's northern and southern regions.</p>
+                        <ul class="mb-4 divide-y divide-gray-200">
+                            <li class="py-2 text-gray-800">Architecture and Fine Arts</li>
+                            <li class="py-2 text-gray-800">Cultural Events</li>
+                            <li class="py-2 text-gray-800">Safety and Security</li>
+                        </ul>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline mt-auto">Learn more</a>
+                    </div>
+                </div>
+                <!-- Seoul -->
+                <div class="bg-white rounded-xl overflow-hidden shadow border flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Seoul" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Seoul</h3>
+                        <p class="text-gray-700 text-sm mb-4 flex-1">Korean Sŏul, formally Sŏul-t’ŭkpyŏlsi (“Special City of Seoul”), city and capital of South Korea (the Republic of Korea).</p>
+                        <ul class="mb-4 divide-y divide-gray-200">
+                            <li class="py-2 text-gray-800">Humanities and Arts</li>
+                            <li class="py-2 text-gray-800">Cultural Events</li>
+                            <li class="py-2 text-gray-800">Safety and Security</li>
+                        </ul>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline mt-auto">Learn more</a>
+                    </div>
+                </div>
+                <!-- San Francisco -->
+                <div class="bg-white rounded-xl overflow-hidden shadow border flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="San Francisco" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">San Francisco</h3>
+                        <p class="text-gray-700 text-sm mb-4 flex-1">It is a cultural and financial centre of the western United States and one of the country's most cosmopolitan cities.</p>
+                        <ul class="mb-4 divide-y divide-gray-200">
+                            <li class="py-2 text-gray-800">Science and Technology</li>
+                            <li class="py-2 text-gray-800">Cultural Events</li>
+                            <li class="py-2 text-gray-800">Safety and Security</li>
+                        </ul>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline mt-auto">Learn more</a>
+                    </div>
+                </div>
+                <!-- Boston -->
+                <div class="bg-white rounded-xl overflow-hidden shadow border flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=400&q=80" alt="Boston" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Boston</h3>
+                        <p class="text-gray-700 text-sm mb-4 flex-1">Best known for its famous baked beans, Fenway Park, The Boston Marathon, and of course for the bar from Cheers.</p>
+                        <ul class="mb-4 divide-y divide-gray-200">
+                            <li class="py-2 text-gray-800">Engineering and Tech</li>
+                            <li class="py-2 text-gray-800">Cultural Events</li>
+                            <li class="py-2 text-gray-800">Safety and Security</li>
+                        </ul>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline mt-auto">Learn more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
